@@ -1,0 +1,11 @@
+.venv
+./build
+build/
+./src/__pycache__/
+./src/*.pyc
+./src/*.pyo
+./src/.pytest_cache/
+./src/kafka_spark_streaming_demo.egg-info/
+src/kafka_spark_streaming_demo.egg-info/
+__pycahche__/
+*.py[oc]
